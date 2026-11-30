@@ -1,6 +1,6 @@
 {
   "source": "Google Scholar",
-  "status": "ok",
+  "status": "cached_fallback",
   "fetched_at": "2026-11-26T13:21:53Z",
   "profile_url": "https://scholar.google.cz/citations?hl=cs&user=398ACWsAAAAJ",
   "user_id": "398ACWsAAAAJ",
@@ -9,5 +9,6 @@
   "h_index": 44,
   "h_index_5y": 30,
   "i10_index": 79,
-  "i10_index_5y": 68
+  "i10_index_5y": 68,
+  "last_attempt_error": "HTTP Error 403: Forbidden"
 }
