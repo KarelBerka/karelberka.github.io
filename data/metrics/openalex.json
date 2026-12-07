@@ -1,13 +1,13 @@
 {
   "source": "OpenAlex",
   "status": "ok",
-  "fetched_at": "2026-11-30T16:25:42Z",
+  "fetched_at": "2026-12-07T16:32:06Z",
   "profile_url": "https://openalex.org/A5049457524",
   "author_id": "A5049457524",
-  "works_count": 186,
-  "raw_works_count": 203,
-  "filtered_homonym_works": 17,
-  "citations": 7687,
+  "works_count": 177,
+  "raw_works_count": 193,
+  "filtered_homonym_works": 16,
+  "citations": 7749,
   "h_index": 39,
   "i10_index": 74,
   "two_yr_mean_citedness": 2.09,
@@ -15,7 +15,7 @@
     {
       "year": 2004,
       "works_count": 2,
-      "oa_works_count": 2,
+      "oa_works_count": 1,
       "cited_by_count": 0
     },
     {
@@ -58,7 +58,7 @@
       "year": 2012,
       "works_count": 7,
       "oa_works_count": 3,
-      "cited_by_count": 89
+      "cited_by_count": 90
     },
     {
       "year": 2013,
@@ -70,61 +70,61 @@
       "year": 2014,
       "works_count": 11,
       "oa_works_count": 3,
-      "cited_by_count": 196
+      "cited_by_count": 197
     },
     {
       "year": 2015,
       "works_count": 12,
       "oa_works_count": 4,
-      "cited_by_count": 268
+      "cited_by_count": 269
     },
     {
       "year": 2016,
       "works_count": 24,
       "oa_works_count": 6,
-      "cited_by_count": 399
+      "cited_by_count": 400
     },
     {
       "year": 2017,
       "works_count": 9,
       "oa_works_count": 7,
-      "cited_by_count": 372
+      "cited_by_count": 373
     },
     {
       "year": 2018,
       "works_count": 17,
       "oa_works_count": 14,
-      "cited_by_count": 407
+      "cited_by_count": 409
     },
     {
       "year": 2019,
       "works_count": 8,
       "oa_works_count": 3,
-      "cited_by_count": 435
+      "cited_by_count": 436
     },
     {
       "year": 2020,
       "works_count": 8,
       "oa_works_count": 6,
-      "cited_by_count": 436
+      "cited_by_count": 442
     },
     {
       "year": 2021,
-      "works_count": 21,
-      "oa_works_count": 19,
+      "works_count": 14,
+      "oa_works_count": 12,
       "cited_by_count": 663
     },
     {
       "year": 2022,
       "works_count": 3,
       "oa_works_count": 2,
-      "cited_by_count": 799
+      "cited_by_count": 804
     },
     {
       "year": 2023,
       "works_count": 8,
       "oa_works_count": 8,
-      "cited_by_count": 744
+      "cited_by_count": 748
     },
     {
       "year": 2024,
@@ -134,26 +134,31 @@
     },
     {
       "year": 2025,
-      "works_count": 13,
-      "oa_works_count": 13,
-      "cited_by_count": 879
+      "works_count": 11,
+      "oa_works_count": 11,
+      "cited_by_count": 881
     },
     {
       "year": 2026,
       "works_count": 19,
       "oa_works_count": 19,
-      "cited_by_count": 854
+      "cited_by_count": 891
     }
   ],
   "per_doi": {
     "10.1016/j.carbon.2014.01.008": {
-      "citations": 314,
+      "citations": 315,
       "openalex_id": "W2013052840",
       "is_oa": false
     },
     "10.1016/j.jinorgbio.2018.03.002": {
-      "citations": 221,
+      "citations": 222,
       "openalex_id": "W2798194035",
+      "is_oa": true
+    },
+    "10.1021/acs.molpharmaceut.4c00975": {
+      "citations": 24,
+      "openalex_id": "W4407767386",
       "is_oa": true
     },
     "10.1021/ct2009208": {
@@ -167,7 +172,7 @@
       "is_oa": false
     },
     "10.1007/s11103-016-0509-0": {
-      "citations": 78,
+      "citations": 79,
       "openalex_id": "W2472927473",
       "is_oa": true
     },
@@ -187,8 +192,18 @@
       "is_oa": false
     },
     "10.1016/j.ejmech.2015.12.023": {
-      "citations": 51,
+      "citations": 50,
       "openalex_id": "W2211381740",
+      "is_oa": true
+    },
+    "10.1016/j.toxlet.2016.11.013": {
+      "citations": 49,
+      "openalex_id": "W2551138522",
+      "is_oa": false
+    },
+    "10.1021/acs.jcim.6c01154": {
+      "citations": 1,
+      "openalex_id": "W7166065487",
       "is_oa": true
     },
     "10.1021/acs.jmedchem.7b01529": {
@@ -201,6 +216,11 @@
       "openalex_id": "W2060903162",
       "is_oa": false
     },
+    "10.1016/j.ejmech.2014.03.054": {
+      "citations": 37,
+      "openalex_id": "W2009852074",
+      "is_oa": false
+    },
     "10.1021/ci500645k": {
       "citations": 36,
       "openalex_id": "W2010177770",
@@ -211,25 +231,15 @@
       "openalex_id": "W2530590278",
       "is_oa": false
     },
-    "10.1021/acs.molpharmaceut.4c00975": {
-      "citations": 23,
-      "openalex_id": "W4407767386",
-      "is_oa": true
-    },
-    "10.1016/j.ejmech.2014.03.054": {
-      "citations": 37,
-      "openalex_id": "W2009852074",
-      "is_oa": false
-    },
     "10.1016/j.phrs.2018.02.029": {
       "citations": 32,
       "openalex_id": "W2793451487",
       "is_oa": false
     },
-    "10.1016/j.bbrc.2005.05.017": {
-      "citations": 31,
-      "openalex_id": "W1988525882",
-      "is_oa": false
+    "10.1021/acs.molpharmaceut.2c01078": {
+      "citations": 19,
+      "openalex_id": "W4327894164",
+      "is_oa": true
     },
     "10.1021/acs.jcim.6b00353": {
       "citations": 27,
@@ -241,6 +251,16 @@
       "openalex_id": "W2950656249",
       "is_oa": false
     },
+    "10.1016/j.bbrc.2005.05.017": {
+      "citations": 31,
+      "openalex_id": "W1988525882",
+      "is_oa": false
+    },
+    "10.1016/j.steroids.2014.04.007": {
+      "citations": 24,
+      "openalex_id": "W2089674352",
+      "is_oa": true
+    },
     "10.1016/j.ejmech.2019.111812": {
       "citations": 23,
       "openalex_id": "W2989033178",
@@ -251,25 +271,15 @@
       "openalex_id": "W2074521442",
       "is_oa": false
     },
-    "10.1021/acs.molpharmaceut.2c01078": {
-      "citations": 19,
-      "openalex_id": "W4327894164",
-      "is_oa": true
-    },
-    "10.1016/j.bbagen.2017.08.002": {
-      "citations": 12,
-      "openalex_id": "W2743579327",
-      "is_oa": false
-    },
     "10.1021/acs.molpharmaceut.3c00766": {
       "citations": 9,
       "openalex_id": "W4396229313",
       "is_oa": true
     },
-    "10.1016/j.steroids.2014.04.007": {
-      "citations": 24,
-      "openalex_id": "W2089674352",
-      "is_oa": true
+    "10.1016/j.bmc.2015.05.031": {
+      "citations": 16,
+      "openalex_id": "W434051510",
+      "is_oa": false
     },
     "10.1016/j.bmcl.2015.04.030": {
       "citations": 14,
@@ -281,20 +291,15 @@
       "openalex_id": "W4387745962",
       "is_oa": true
     },
-    "10.1016/j.ejmech.2022.114831": {
-      "citations": 8,
-      "openalex_id": "W4301401318",
-      "is_oa": false
-    },
-    "10.1016/j.bmc.2015.05.031": {
-      "citations": 16,
-      "openalex_id": "W434051510",
-      "is_oa": false
-    },
     "10.1002/jcc.24473": {
-      "citations": 12,
+      "citations": 13,
       "openalex_id": "W2519648104",
       "is_oa": true
+    },
+    "10.1016/j.bbagen.2017.08.002": {
+      "citations": 12,
+      "openalex_id": "W2743579327",
+      "is_oa": false
     },
     "10.1016/j.ejmech.2017.01.018": {
       "citations": 11,
@@ -306,34 +311,29 @@
       "openalex_id": "W2977922816",
       "is_oa": true
     },
-    "10.1007/978-1-0716-0270-6_1": {
+    "10.1016/j.ejmech.2022.114831": {
       "citations": 8,
-      "openalex_id": "W3003901882",
+      "openalex_id": "W4301401318",
       "is_oa": false
-    },
-    "10.1016/j.toxlet.2016.11.013": {
-      "citations": 49,
-      "openalex_id": "W2551138522",
-      "is_oa": false
-    },
-    "10.1016/j.bbamem.2017.07.016": {
-      "citations": 4,
-      "openalex_id": "W2741050744",
-      "is_oa": true
-    },
-    "10.1007/978-1-0716-4007-4_12": {
-      "citations": 3,
-      "openalex_id": "W4400593039",
-      "is_oa": true
-    },
-    "10.1016/j.bpj.2017.11.1912": {
-      "citations": 2,
-      "openalex_id": "W2791842342",
-      "is_oa": true
     },
     "10.1002/cphc.201100664": {
       "citations": 7,
       "openalex_id": "W2130432840",
+      "is_oa": false
+    },
+    "10.1002/cphc.200800401": {
+      "citations": 7,
+      "openalex_id": "W2132481985",
+      "is_oa": false
+    },
+    "10.1016/j.bbamem.2012.10.029": {
+      "citations": 7,
+      "openalex_id": "W2171016744",
+      "is_oa": true
+    },
+    "10.1007/978-1-0716-0270-6_1": {
+      "citations": 8,
+      "openalex_id": "W3003901882",
       "is_oa": false
     },
     "10.1007/978-1-4939-9161-7_3": {
@@ -341,14 +341,29 @@
       "openalex_id": "W2934775469",
       "is_oa": false
     },
+    "10.1016/j.bbamem.2017.07.016": {
+      "citations": 5,
+      "openalex_id": "W2741050744",
+      "is_oa": true
+    },
     "10.1007/978-3-319-47388-8": {
       "citations": 4,
       "openalex_id": "W2580523008",
       "is_oa": false
     },
-    "10.1016/j.bbamem.2012.10.029": {
-      "citations": 6,
-      "openalex_id": "W2171016744",
+    "10.1007/978-1-0716-4007-4_12": {
+      "citations": 3,
+      "openalex_id": "W4400593039",
+      "is_oa": true
+    },
+    "10.1016/j.nbt.2016.06.1292": {
+      "citations": 2,
+      "openalex_id": "W2461172897",
+      "is_oa": false
+    },
+    "10.1016/j.bpj.2017.11.1912": {
+      "citations": 2,
+      "openalex_id": "W2791842342",
       "is_oa": true
     },
     "10.1007/978-3-319-47388-8_3": {
@@ -366,9 +381,9 @@
       "openalex_id": "W2584016709",
       "is_oa": true
     },
-    "10.1021/acs.jcim.6c01154": {
+    "10.1016/j.jsbmb.2023.106365": {
       "citations": 1,
-      "openalex_id": "W7166065487",
+      "openalex_id": "W4384502009",
       "is_oa": true
     },
     "10.1016/j.bpj.2017.11.307": {
@@ -376,49 +391,49 @@
       "openalex_id": "W2794027508",
       "is_oa": true
     },
-    "10.1016/j.jsbmb.2023.106365": {
-      "citations": 1,
-      "openalex_id": "W4384502009",
-      "is_oa": true
-    },
-    "10.1002/cphc.200800401": {
-      "citations": 7,
-      "openalex_id": "W2132481985",
-      "is_oa": false
-    },
-    "10.1016/j.nbt.2016.06.1292": {
-      "citations": 2,
-      "openalex_id": "W2461172897",
-      "is_oa": false
-    },
     "10.1016/j.bpj.2017.11.308": {
       "citations": 0,
       "openalex_id": "W2792318814",
       "is_oa": true
     },
     "10.1093/nar/gkab314": {
-      "citations": 1337,
+      "citations": 1351,
       "openalex_id": "W3159719254",
       "is_oa": true
     },
     "10.1093/nar/gkaa1079": {
-      "citations": 585,
+      "citations": 593,
       "openalex_id": "W3106745904",
       "is_oa": true
     },
     "10.1093/nar/gky309": {
-      "citations": 373,
+      "citations": 375,
       "openalex_id": "W2802723872",
       "is_oa": true
     },
     "10.1093/nar/gkt940": {
-      "citations": 335,
+      "citations": 339,
       "openalex_id": "W4240895940",
       "is_oa": true
     },
+    "10.1093/nar/gkv1116": {
+      "citations": 193,
+      "openalex_id": "W2145374174",
+      "is_oa": true
+    },
+    "10.1021/jp208731g": {
+      "citations": 175,
+      "openalex_id": "W2329211971",
+      "is_oa": false
+    },
     "10.1021/jp204488j": {
-      "citations": 164,
+      "citations": 166,
       "openalex_id": "W2041774824",
+      "is_oa": true
+    },
+    "10.1093/nar/gks363": {
+      "citations": 155,
+      "openalex_id": "W2069309953",
       "is_oa": true
     },
     "10.1038/nmeth.4499": {
@@ -426,18 +441,28 @@
       "openalex_id": "W2771627141",
       "is_oa": false
     },
+    "10.1093/nar/gkz853": {
+      "citations": 139,
+      "openalex_id": "W2978232173",
+      "is_oa": true
+    },
+    "10.1093/bioinformatics/btaf486": {
+      "citations": 30,
+      "openalex_id": "W4413950864",
+      "is_oa": true
+    },
     "10.1021/jp4059559": {
       "citations": 130,
       "openalex_id": "W2327129143",
       "is_oa": false
     },
     "10.1021/jp4112052": {
-      "citations": 127,
+      "citations": 128,
       "openalex_id": "W2329732701",
       "is_oa": false
     },
     "10.1039/c5cc00636h": {
-      "citations": 112,
+      "citations": 113,
       "openalex_id": "W2022788097",
       "is_oa": false
     },
@@ -451,38 +476,8 @@
       "openalex_id": "W3214131546",
       "is_oa": true
     },
-    "10.1093/nar/gkaa367": {
-      "citations": 68,
-      "openalex_id": "W3025953134",
-      "is_oa": true
-    },
-    "10.1093/bioinformatics/btaf486": {
-      "citations": 28,
-      "openalex_id": "W4413950864",
-      "is_oa": true
-    },
-    "10.1093/nar/gkv1116": {
-      "citations": 193,
-      "openalex_id": "W2145374174",
-      "is_oa": true
-    },
-    "10.1021/jp208731g": {
-      "citations": 173,
-      "openalex_id": "W2329211971",
-      "is_oa": false
-    },
-    "10.1093/nar/gks363": {
-      "citations": 154,
-      "openalex_id": "W2069309953",
-      "is_oa": true
-    },
-    "10.1093/nar/gkz853": {
-      "citations": 137,
-      "openalex_id": "W2978232173",
-      "is_oa": true
-    },
     "10.1021/ct800508v": {
-      "citations": 103,
+      "citations": 104,
       "openalex_id": "W2083981585",
       "is_oa": false
     },
@@ -491,10 +486,35 @@
       "openalex_id": "W2087340166",
       "is_oa": false
     },
+    "10.1093/nar/gkaa367": {
+      "citations": 69,
+      "openalex_id": "W3025953134",
+      "is_oa": true
+    },
+    "10.1093/nar/gkag372": {
+      "citations": 2,
+      "openalex_id": "W7155496969",
+      "is_oa": true
+    },
     "10.1021/jp311802x": {
       "citations": 62,
       "openalex_id": "W2331610280",
       "is_oa": false
+    },
+    "10.1093/nar/gkag379": {
+      "citations": 1,
+      "openalex_id": "W7156366365",
+      "is_oa": true
+    },
+    "10.1093/nar/gkag511": {
+      "citations": 1,
+      "openalex_id": "W7161821857",
+      "is_oa": true
+    },
+    "10.1093/nar/gkag1151": {
+      "citations": 1,
+      "openalex_id": "W7228292766",
+      "is_oa": true
     },
     "10.1055/s-0033-1351098": {
       "citations": 51,
@@ -504,6 +524,16 @@
     "10.1021/jm4006884": {
       "citations": 49,
       "openalex_id": "W2055121108",
+      "is_oa": true
+    },
+    "10.1038/s41598-021-91494-8": {
+      "citations": 35,
+      "openalex_id": "W3166375275",
+      "is_oa": true
+    },
+    "10.1093/nar/gkad1012": {
+      "citations": 24,
+      "openalex_id": "W4388622554",
       "is_oa": true
     },
     "10.1021/la503289v": {
@@ -516,9 +546,9 @@
       "openalex_id": "W2769235105",
       "is_oa": true
     },
-    "10.1038/s41598-021-91494-8": {
+    "10.1039/c6ob01479h": {
       "citations": 34,
-      "openalex_id": "W3166375275",
+      "openalex_id": "W2509120642",
       "is_oa": true
     },
     "10.1021/jp3127829": {
@@ -526,34 +556,9 @@
       "openalex_id": "W2325830593",
       "is_oa": false
     },
-    "10.1093/nar/gkad1012": {
-      "citations": 23,
-      "openalex_id": "W4388622554",
-      "is_oa": true
-    },
-    "10.1111/j.1471-4159.2004.02758.x": {
-      "citations": 35,
-      "openalex_id": "W1976702208",
-      "is_oa": true
-    },
-    "10.1039/c6ob01479h": {
-      "citations": 34,
-      "openalex_id": "W2509120642",
-      "is_oa": true
-    },
     "10.1021/jp5092366": {
       "citations": 29,
       "openalex_id": "W2085203239",
-      "is_oa": false
-    },
-    "10.1093/database/baz078": {
-      "citations": 24,
-      "openalex_id": "W2954428948",
-      "is_oa": true
-    },
-    "10.1111/febs.16270": {
-      "citations": 15,
-      "openalex_id": "W3212985423",
       "is_oa": false
     },
     "10.1039/c7nr07342a": {
@@ -561,19 +566,39 @@
       "openalex_id": "W2769377772",
       "is_oa": true
     },
+    "10.1093/database/baz078": {
+      "citations": 24,
+      "openalex_id": "W2954428948",
+      "is_oa": true
+    },
+    "10.1111/j.1471-4159.2004.02758.x": {
+      "citations": 36,
+      "openalex_id": "W1976702208",
+      "is_oa": false
+    },
     "10.1111/cbdd.12618": {
       "citations": 18,
       "openalex_id": "W2109353234",
       "is_oa": true
     },
-    "10.1039/d0me00160k": {
-      "citations": 12,
-      "openalex_id": "W3127786658",
-      "is_oa": true
-    },
     "10.1093/nar/gkaf401": {
       "citations": 3,
       "openalex_id": "W4410251246",
+      "is_oa": true
+    },
+    "10.1038/s41598-025-01074-3": {
+      "citations": 3,
+      "openalex_id": "W4411023764",
+      "is_oa": true
+    },
+    "10.1111/febs.16270": {
+      "citations": 15,
+      "openalex_id": "W3212985423",
+      "is_oa": false
+    },
+    "10.1039/d0me00160k": {
+      "citations": 12,
+      "openalex_id": "W3127786658",
       "is_oa": true
     },
     "10.1093/bioinformatics/btab505": {
@@ -586,24 +611,9 @@
       "openalex_id": "W4375954896",
       "is_oa": true
     },
-    "10.1093/nar/gkag372": {
-      "citations": 2,
-      "openalex_id": "W7155496969",
-      "is_oa": true
-    },
     "10.1093/nar/gkad411": {
       "citations": 3,
       "openalex_id": "W4376872034",
-      "is_oa": true
-    },
-    "10.1093/bioadv/vbaf231": {
-      "citations": 1,
-      "openalex_id": "W4415197838",
-      "is_oa": true
-    },
-    "10.1093/nar/gkag379": {
-      "citations": 1,
-      "openalex_id": "W7156366365",
       "is_oa": true
     },
     "10.1107/s2059798320014515": {
@@ -611,19 +621,19 @@
       "openalex_id": "W3106958635",
       "is_oa": true
     },
-    "10.1093/bioinformatics/btac384": {
-      "citations": 2,
-      "openalex_id": "W4282931350",
-      "is_oa": true
-    },
-    "10.1038/s41598-025-01074-3": {
-      "citations": 3,
-      "openalex_id": "W4411023764",
-      "is_oa": true
-    },
     "10.1111/j.1471-4159.2004.02965.x": {
       "citations": 2,
       "openalex_id": "W4248682773",
+      "is_oa": true
+    },
+    "10.1093/bioadv/vbaf231": {
+      "citations": 1,
+      "openalex_id": "W4415197838",
+      "is_oa": true
+    },
+    "10.1093/bioinformatics/btac384": {
+      "citations": 2,
+      "openalex_id": "W4282931350",
       "is_oa": true
     },
     "10.1039/d6cp00146g": {
@@ -631,23 +641,13 @@
       "openalex_id": "W7151596737",
       "is_oa": true
     },
-    "10.1093/nar/gkag511": {
-      "citations": 0,
-      "openalex_id": "W7161821857",
-      "is_oa": true
-    },
     "10.1093/europace/euag156": {
       "citations": 0,
       "openalex_id": "W7165171519",
       "is_oa": true
     },
-    "10.1093/nar/gkag1151": {
-      "citations": 0,
-      "openalex_id": "W7228292766",
-      "is_oa": true
-    },
     "10.1186/1758-2946-5-39": {
-      "citations": 364,
+      "citations": 366,
       "openalex_id": "W2140387095",
       "is_oa": true
     },
@@ -657,7 +657,7 @@
       "is_oa": true
     },
     "10.1186/s12859-014-0379-x": {
-      "citations": 146,
+      "citations": 147,
       "openalex_id": "W2171075097",
       "is_oa": true
     },
@@ -667,17 +667,22 @@
       "is_oa": false
     },
     "10.1124/dmd.115.068569": {
-      "citations": 57,
+      "citations": 58,
       "openalex_id": "W2265327458",
       "is_oa": true
     },
     "10.1186/s13321-025-01082-5": {
-      "citations": 6,
+      "citations": 8,
       "openalex_id": "W4415462938",
       "is_oa": true
     },
+    "10.12688/f1000research.74502.2": {
+      "citations": 17,
+      "openalex_id": "W3214384442",
+      "is_oa": true
+    },
     "10.1186/s13321-021-00528-w": {
-      "citations": 7,
+      "citations": 8,
       "openalex_id": "W3175731521",
       "is_oa": true
     },
@@ -690,11 +695,6 @@
       "citations": 1,
       "openalex_id": "W2805753324",
       "is_oa": false
-    },
-    "10.12688/f1000research.74502.2": {
-      "citations": 15,
-      "openalex_id": "W3214384442",
-      "is_oa": true
     },
     "10.26434/chemrxiv.15001700/v1": {
       "citations": 0,
