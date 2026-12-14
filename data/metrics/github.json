@@ -1,7 +1,7 @@
 {
   "source": "GitHub",
   "status": "ok",
-  "fetched_at": "2026-12-07T16:32:40Z",
+  "fetched_at": "2026-12-14T21:53:03Z",
   "total_repos": 36,
   "fetched_ok": 36,
   "errors": {
@@ -229,7 +229,7 @@
       "stars": 0,
       "forks": 2,
       "language": "PHP",
-      "pushed_at": "2026-12-06",
+      "pushed_at": "2026-12-14",
       "updated_at": "2026-10-08",
       "archived": false,
       "has_pages": false,
@@ -250,11 +250,11 @@
     },
     "molstar/molstar": {
       "full_name": "molstar/molstar",
-      "stars": 1050,
+      "stars": 1054,
       "forks": 271,
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
-      "updated_at": "2026-12-06",
+      "pushed_at": "2026-12-14",
+      "updated_at": "2026-12-14",
       "archived": false,
       "has_pages": true,
       "homepage": "https://molstar.org",
