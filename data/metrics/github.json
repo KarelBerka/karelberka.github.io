@@ -1,7 +1,7 @@
 {
   "source": "GitHub",
   "status": "ok",
-  "fetched_at": "2026-12-14T21:53:03Z",
+  "fetched_at": "2026-12-21T12:30:16Z",
   "total_repos": 36,
   "fetched_ok": 36,
   "errors": {
@@ -45,15 +45,15 @@
       "license": null
     },
     "karelberka/2d-permeability-simulator": {
-      "full_name": "KarelBerka/2D-permeability-simulator",
+      "full_name": "chemdatalab/2D-permeability-simulator",
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-02",
-      "updated_at": "2026-10-27",
+      "pushed_at": "2026-12-20",
+      "updated_at": "2026-12-15",
       "archived": false,
       "has_pages": true,
-      "homepage": "",
+      "homepage": "https://chemdatalab.github.io/2D-permeability-simulator/",
       "license": "MIT"
     },
     "karelberka/alphafoldology": {
@@ -193,7 +193,7 @@
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-02",
+      "pushed_at": "2026-12-15",
       "updated_at": "2026-11-25",
       "archived": false,
       "has_pages": true,
@@ -229,7 +229,7 @@
       "stars": 0,
       "forks": 2,
       "language": "PHP",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-18",
       "updated_at": "2026-10-08",
       "archived": false,
       "has_pages": false,
@@ -250,11 +250,11 @@
     },
     "molstar/molstar": {
       "full_name": "molstar/molstar",
-      "stars": 1054,
-      "forks": 271,
+      "stars": 1061,
+      "forks": 276,
       "language": "TypeScript",
-      "pushed_at": "2026-12-14",
-      "updated_at": "2026-12-14",
+      "pushed_at": "2026-12-19",
+      "updated_at": "2026-12-21",
       "archived": false,
       "has_pages": true,
       "homepage": "https://molstar.org",
